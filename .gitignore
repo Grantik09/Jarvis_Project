@@ -1,0 +1,85 @@
+# Python
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+
+venv/
+.env
+
+# Database
+
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+
+*.log
+
+# Audio
+
+*.wav
+*.mp3
+
+# Vision
+
+vision/current_screen.png
+
+# ChromaDB
+
+memory/chroma_db/
+knowledge/chroma_db/
+
+# Reports
+
+reports/
+
+# Build
+
+build/
+dist/
+*.spec
+
+# VSCode
+
+.vscode/
+
+# JetBrains
+
+.idea/
+
+# Windows
+
+Thumbs.db
+Desktop.ini
+
+# Ignore all contents
+whisper.cpp/*
+piper/*
+
+# Keep folder placeholders
+!whisper.cpp/.gitkeep
+!piper/.gitkeep
+# Temporary
+
+temp/
+tmp/
+cache/
+
+# Testing
+
+pytest_cache/
+
+# Secrets
+
+config.json
+secrets.json
+apikeys.json
+
+# Ollama Cache
+
+ollama_models/

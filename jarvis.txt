@@ -1,0 +1,269 @@
+# JARVIS MASTER CONTEXT
+
+## Project Name
+
+Jarvis AI Assistant
+
+---
+
+## Goal
+
+A local AI assistant inspired by Iron Man's Jarvis.
+
+Features:
+
+* Offline Speech Recognition
+* Offline Text To Speech
+* Wake Word Detection
+* Multi-Agent Architecture
+* Semantic Memory
+* Browser Automation
+* Vision AI
+* OCR
+* Desktop Control
+* Workflow Automation
+* Knowledge Base (RAG)
+* Dashboard UI
+
+---
+
+## Folder Structure
+
+Jarvis_Project/
+
+jarvis/
+whisper.cpp/
+piper/
+jarvis_ui/
+
+---
+
+## Core Modules
+
+### Voice
+
+speech_to_text.py
+
+text_to_speech.py
+
+wake_word.py
+
+---
+
+### Core
+
+brain.py
+
+router.py
+
+tool_registry.py
+
+register_tools.py
+
+---
+
+### Memory
+
+semantic_memory.py
+
+memory_manager.py
+
+memory_scorer.py
+
+---
+
+### Agents
+
+planner_agent.py
+
+research_agent.py
+
+coding_agent.py
+
+vision_agent.py
+
+security_agent.py
+
+agent_manager.py
+
+---
+
+### Vision
+
+screenshot.py
+
+ocr.py
+
+vision_manager.py
+
+---
+
+### Tools
+
+browser_ai_tool.py
+
+monitor_tool.py
+
+clipboard_tool.py
+
+pdf_tool.py
+
+system_tool.py
+
+---
+
+### Automation
+
+workflow_manager.py
+
+task_executor.py
+
+task_planner.py
+
+---
+
+### Desktop
+
+mouse_controller.py
+
+keyboard_controller.py
+
+window_controller.py
+
+desktop_manager.py
+
+---
+
+### Knowledge Base
+
+document_loader.py
+
+document_indexer.py
+
+retriever.py
+
+rag_manager.py
+
+knowledge_manager.py
+
+---
+
+### Learning
+
+usage_tracker.py
+
+habit_detector.py
+
+recommendation_engine.py
+
+learning_manager.py
+
+---
+
+### Commander
+
+planner.py
+
+executor.py
+
+verifier.py
+
+report_builder.py
+
+commander.py
+
+---
+
+### Dashboard
+
+dashboard.py
+
+system_monitor.py
+
+agent_monitor.py
+
+memory_monitor.py
+
+---
+
+## Technologies
+
+Python
+
+Whisper.cpp
+
+Piper
+
+Ollama
+
+ChromaDB
+
+SentenceTransformers
+
+Playwright
+
+PyAutoGUI
+
+OpenCV
+
+CustomTkinter
+
+SQLite
+
+---
+
+## Current Known Issues
+
+1. Wake Word Detection Accuracy
+
+2. Whisper Mishearing Commands
+
+3. Audio Pipeline Delay
+
+4. UI Synchronization
+
+5. Memory Reliability
+
+---
+
+## Future Improvements
+
+1. Better Speech Recognition
+
+2. OpenWakeWord
+
+3. Improved Dashboard
+
+4. Faster RAG
+
+5. Better Memory Scoring
+
+6. Better Desktop Operator
+
+7. Packaging
+
+8. Docker Support
+
+9. REST API
+
+10. Installer
+
+---
+
+## Philosophy
+
+Stability First.
+
+Do not add major features before fixing existing systems.
+
+Focus on:
+
+Reliability
+
+Performance
+
+Documentation
+
+Testing
+
+User Experience

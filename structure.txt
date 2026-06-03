@@ -1,0 +1,127 @@
+Jarvis_Project/
+│
+├── jarvis/
+│   │
+│   ├── core/
+│   │   ├── brain.py
+│   │   ├── config.py
+│   │   ├── router.py
+│   │   ├── tool_registry.py
+│   │   └── register_tools.py
+│   │
+│   ├── voice/
+│   │   ├── speech_to_text.py
+│   │   ├── text_to_speech.py
+│   │   └── wake_word.py
+│   │
+│   ├── memory/
+│   │   ├── conversation_memory.py
+│   │   ├── memory.py
+│   │   ├── memory_categories.py
+│   │   ├── memory_cleaner.py
+│   │   ├── semantic_memory.py
+│   │   ├── memory_manager.py
+│   │   ├── memory_scorer.py
+│   │   └── chroma_db/
+│   │
+│   ├── agents/
+│   │   ├── base_agent.py
+│   │   ├── planner_agent.py
+│   │   ├── coding_agent.py
+│   │   ├── research_agent.py
+│   │   ├── vision_agent.py
+│   │   ├── security_agent.py
+│   │   └── agent_manager.py
+│   │
+│   ├── agent_tools/
+│   │   ├── browser_actions.py
+│   │   ├── memory_actions.py
+│   │   ├── system_actions.py
+│   │   └── vision_actions.py
+│   │
+│   ├── automation/
+│   │   ├── autonomous_executor.py
+│   │   ├── execution_memory.py
+│   │   ├── workflow_manager.py
+│   │   ├── task_planner.py
+│   │   └── task_executor.py
+│   │
+│   ├── commander/
+│   │   ├── commander.py
+│   │   ├── planner.py
+│   │   ├── executor.py
+│   │   ├── verifier.py
+│   │   └── report_builder.py
+│   │
+│   ├── tools/
+│   │   ├── browser_ai_tool.py
+│   │   ├── browser_tool.py
+│   │   ├── monitor_tool.py
+│   │   ├── clipboard_tool.py
+│   │   ├── pdf_tool.py
+│   │   ├── file_tool.py
+│   │   ├── system_tool.py
+│   │   └── tool_manager.py
+│   │
+│   ├── vision/
+│   │   ├── screenshot.py
+│   │   ├── ocr.py
+│   │   └── vision_manager.py
+│   │
+│   ├── desktop/
+│   │   ├── mouse_controller.py
+│   │   ├── keyboard_controller.py
+│   │   ├── window_controller.py
+│   │   └── desktop_manager.py
+│   │
+│   ├── operator/
+│   │   ├── operator_agent.py
+│   │   ├── desktop_operator.py
+│   │   ├── action_executor.py
+│   │   └── task_recorder.py
+│   │
+│   ├── knowledge/
+│   │   ├── document_loader.py
+│   │   ├── document_chunker.py
+│   │   ├── document_indexer.py
+│   │   ├── retriever.py
+│   │   ├── knowledge_manager.py
+│   │   └── rag_manager.py
+│   │
+│   ├── learning/
+│   │   ├── learning_manager.py
+│   │   ├── habit_detector.py
+│   │   ├── recommendation_engine.py
+│   │   ├── usage_tracker.py
+│   │   └── workflow_memory.py
+│   │
+│   ├── realtime/
+│   │   ├── background_listener.py
+│   │   ├── event_system.py
+│   │   ├── realtime_manager.py
+│   │   ├── state_manager.py
+│   │   └── task_queue.py
+│   │
+│   ├── reports/
+│   │   └── report_generator.py
+│   │
+│   ├── scheduler/
+│   │   ├── reminder_manager.py
+│   │   └── task_scheduler.py
+│   │
+│   ├── plugins/
+│   │
+│   └── main.py
+│
+├── jarvis_ui/
+│   ├── app.py
+│   ├── dashboard.py
+│   ├── memory_monitor.py
+│   ├── orb.py
+│   └── system_monitor.py
+│
+├── whisper.cpp/
+│
+├── piper/
+│
+├── requirements.txt
